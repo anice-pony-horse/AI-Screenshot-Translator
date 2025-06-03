@@ -7,8 +7,8 @@
     <script type="text/x-mathjax-config">
         MathJax.Hub.Config({
             tex2jax: {
-                inlineMath: [['$','$'], ['\$$','\\\\$$']],
-                displayMath: [['$$','$$'], ['\$$','\\\\$$']],
+                inlineMath: [['$', '$'], ['\\(', '\\)']], 
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
                 processEscapes: true,
                 ignoreClass: "no-mathjax"
             },
@@ -38,6 +38,8 @@
             padding: 10px;
             border-radius: 5px;
             overflow-x: auto;
+            white-space: pre-wrap; 
+            word-wrap: break-word;
         }
 
         code {
@@ -118,11 +120,11 @@
 
 <body>
     <div id="rendered-content">
-        <!-- RENDERED_CONTENT_PLACEHOLDER -->
+        < !-- RENDERED_CONTENT_PLACEHOLDER -->
     </div>
 
     <div id="raw-content" class="hidden">
-        <pre><!-- RAW_CONTENT_PLACEHOLDER --></pre>
+        <pre>< !-- RAW_CONTENT_PLACEHOLDER --></pre>
     </div>
 </body>
 
